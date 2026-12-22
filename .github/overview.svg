@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 232" role="img" aria-label="IELTS Study Room">
+<title>IELTS Study Room</title>
+<style>:root{--bg:#0c1928;--ink:#f5f8fc;--accent:#D7AEFF}
+.bg,.face{fill:var(--bg,#0c1928)} .accent,.solid{fill:var(--accent,#D7AEFF)} .line{stroke:var(--accent,#D7AEFF)} .title{fill:var(--ink,#f5f8fc)}</style>
+<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" class="accent" opacity=".23"/></pattern></defs>
+<rect width="1100" height="232" rx="20" class="bg"/>
+<rect x="610" y="12" width="472" height="208" fill="url(#grid)"/>
+<g font-family="Arial, sans-serif"><rect x="49" y="43" width="26" height="4" class="accent"/>
+<text x="90" y="51" class="accent" font-size="16" font-weight="bold" letter-spacing="3">ACADEMIC ENGLISH</text>
+<text x="46" y="135" class="title" font-weight="bold" font-size="58" letter-spacing="-2">IELTS Study Room</text>
+<text x="50" y="188" class="accent" font-family="Consolas,monospace" font-size="21" letter-spacing="1.5">READ   /   LISTEN   /   WRITE</text></g>
+<g transform="translate(847 116)" fill="none" class="line" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"><path d="M0 69Q-52 31 -136 51V-59Q-58 -79 0 -43Q58 -79 136 -59V51Q52 31 0 69V-43" /><path d="M-109 -34q45 -9 84 10M25 -24q39 -19 83 -10" opacity=".6"/><path d="M-109 -12q45 -9 84 10M25 -2q39 -19 83 -10" opacity=".6"/><path d="M-109 10q45 -9 84 10M25 20q39 -19 83 -10" opacity=".6"/><path d="M-109 32q45 -9 84 10M25 42q39 -19 83 -10" opacity=".6"/></g></svg>

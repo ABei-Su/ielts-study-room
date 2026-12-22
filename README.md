@@ -1,14 +1,29 @@
-# IELTS 自习室
+![IELTS Study Room · READ   /   LISTEN   /   WRITE](.github/overview.svg)
 
-新增独立版：普通账号密码登录、服务器保存、手机电脑同步，见 [独立部署说明](docs/independent-deployment.md)。`npm run build:independent` 构建，配置环境后 `npm run start:independent` 启动。独立网址尚未部署，不能使用原 chatgpt.site 地址验证新登录功能。
+# 雅思自习室 · Web 版
 
-私人 IELTS Academic 学习网站。包含 22 组可追溯的 IELTS.org 官方样题（听力、阅读、写作）、原版音频/PDF、客观题核对、作文自动保存、练习历史、生词本与间隔复习。官方样题不冒充历年考场真题；写作提供字数与自查，不提供未经验证的 AI 分数。
+围绕 22 组 IELTS.org 官方样题，集中管理答题记录、作文草稿和生词复习。支持 Sites 与独立部署两种方式。
 
-使用：登录后从侧栏选择科目，打开官方题目并在本站作答。输入自动保存到账号所属云端数据库。刷新或换设备登录同一账号后可继续；临时断网时保留本机恢复副本并提供导出。提交后记录锁定，需要重新练习时新建一份。外部 PDF/音频需要网络；无法嵌入时使用“打开原题”。
+**[独立部署](docs/independent-deployment.md)　 · 　[样题来源](docs/source-audit-2026-09-29.md)　 · 　[数据架构](ARCHITECTURE.md)**
+
+## 练习与同步
+
+登录后从侧栏选择科目，打开官方题目并在本站作答。输入自动保存到账号所属云端数据库。刷新或换设备登录同一账号后可继续；临时断网时保留本机恢复副本并提供导出。提交后记录锁定，需要重新练习时新建一份。外部 PDF/音频需要网络；无法嵌入时使用“打开原题”。
 
 验证：`npm run verify` 执行格式、领域测试、类型、应用 lint、治理检查和生产构建。启动本地开发并应用 D1 migration 后，`node tests/api.mjs` 额外验证鉴权、隔离、重复请求、并发冲突和提交计分；该脚本只允许 localhost。私人生产网站不启用预览模拟身份。
 
-部署与本地运行沿用下方框架说明。数据边界及迁移见 ARCHITECTURE.md 与 docs/adr/0001-personal-study.md。
+## 部署方式
+
+独立版通过 `npm run build:independent` 构建，配置环境后用 `npm run start:independent` 启动。独立网址尚未部署。
+
+| 运行方式 | 身份与存储 | 操作依据 |
+| --- | --- | --- |
+| Sites | 平台身份与 D1 | 下方框架说明及 [Sites 架构决定](docs/adr/0001-personal-study.md) |
+| 独立版 | 个人账号与持久化 SQLite | [独立版架构决定](docs/adr/0002-independent-hosting.md)及[部署步骤](docs/independent-deployment.md) |
+
+官方样题不等同于历年真题。写作仅提供字数与自查。
+
+本地预览中的测试账号和数据仅用于验证，切勿对线上地址运行集成测试。
 
 ## Framework operations
 
